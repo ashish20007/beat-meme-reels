@@ -1,0 +1,12 @@
+{
+  "out": "out/reel.mp4",
+  "style": "aura",
+  "image_dir": "pics",
+  "panels": [
+    {"src": "hero#0", "lines": ["ME AFTER FIXING", "*ONE BUG"], "dur": 3.5}
+  ],
+  "cuts": ["hero#1", "hero#2", "hero#3", "clip.mp4"],
+  "music": "song.mp3",
+  "drop": 31.95,
+  "sfx": {"boom": "sfx/boom.mp3", "hit": "sfx/hit.mp3", "whoosh": "sfx/whoosh.mp3"}
+}
